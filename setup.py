@@ -11,7 +11,7 @@ exec(version_path.read_text(), namespace)
 setup(
     name='MacSesh',
     version=namespace['__version__'],
-    packages=['macsesh'],
+    packages=['macsesh', 'macsesh._securetransport'],
     license='GPLv3',
     description='Tools for letting the macOS Keychain verify certs for python requests',
     long_description=readme.read_text(),
